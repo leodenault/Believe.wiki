@@ -30,4 +30,4 @@ This requires that you have Ant installed on your system. Checkout the source co
 
           java -jar MusicGame.jar
 
-For instructions on how to run the game, see this page.
+For instructions on how to [play the game](https://github.com/leodenault/Believe/wiki/Playing-the-Game), see this page.
