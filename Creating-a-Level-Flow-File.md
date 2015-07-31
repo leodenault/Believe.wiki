@@ -6,7 +6,6 @@ A level flow file is a `.lfl` file that is read by the game to produce a level. 
 
 A level flow file has the following general structure:
 
-    TopBarImage = res/graphics/sprites/testScoreBar.png
     Song = customSongs/MySong.ogg
     Keys = a s k l
     Tempo = 145
@@ -29,17 +28,13 @@ The file can be split into two parts.
 
 Every line before the `BEGIN` term is part of the configuration. It consists of name and value pairs. Each of the following values are mandatory for the level to work.
 
-##### TopBarImage
-
-This line should be exactly as written above, as it will soon be removed from the possible configuration values. It is the image that is used at the top of the playing area as a visual reference for timing beats.
-
 ##### Song
 
 This is the file that is used to play the song in the level. The path should start with `customSongs/` and end with the path to the file in the `customSongs` directory.
 
 ##### Keys
 
-These are the keys that will be used to detect the player's keystrokes when matching the beats. Since the TopBarImage attribute will always be the same for now, it is recommended to leave the keys to A, S, K, and L. It is possible to use other keys, with more or less of them as well, however the top bar image will not change to reflect this.
+These are the keys that will be used to detect the player's keystrokes when matching the beats.
 
 ##### Tempo
 
